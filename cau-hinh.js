@@ -17,7 +17,7 @@ var CAU_HINH = {
   // Link danh sách sách nói (playlist YouTube, Google Drive, SoundCloud…)
   sachNoi: "https://www.youtube.com/@KinhNikayagianggiai-Audi-lr1go",
 
-  // Link kênh YouTube, ví dụ: "https://www.youtube.com/@tenkenh"
+  // Link kênh YouTube, ví dụ: "https://www.youtube.com/@LinhQuyPh%C3%A1p%E1%BA%A4n-l7q"
   youtube: "",
 
   // Link fanpage Facebook, ví dụ: "https://www.facebook.com/tenfanpage"
