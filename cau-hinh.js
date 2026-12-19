@@ -24,7 +24,7 @@ var CAU_HINH = {
   fanpage: "",
 
   // Trang thư viện Linh Quy
-  thuVien: "https://linhquyphapan.vn",
+  thuVien: "https://thuvienlinhquy.com",
 
   // Link thư mục bài giảng văn bản (Word/PDF), ví dụ Google Drive
   baiGiangVanBan: "",
