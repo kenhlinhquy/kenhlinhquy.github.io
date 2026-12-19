@@ -30,7 +30,7 @@ var CAU_HINH = {
   baiGiangVanBan: "",
 
   // Link tham gia cộng đồng Zalo "Đạo Tràng NIKAYA" (đã điền sẵn)
-  zaloCongDong: "https://zaloapp.com/qr/g/jecfrc646?src=qr",
+  zaloCongDong: "https://zalo.me/g/jecfrc646",
 
 
   /* ---------- MỚI CẬP NHẬT (sửa hằng tuần) ---------- */
