@@ -15,7 +15,7 @@ var CAU_HINH = {
   /* ---------- CÁC KÊNH (thẻ bấm chính) ---------- */
 
   // Link danh sách sách nói (playlist YouTube, Google Drive, SoundCloud…)
-  sachNoi: "",
+  sachNoi: "https://www.youtube.com/@KinhNikayagianggiai-Audi-lr1go",
 
   // Link kênh YouTube, ví dụ: "https://www.youtube.com/@tenkenh"
   youtube: "",
